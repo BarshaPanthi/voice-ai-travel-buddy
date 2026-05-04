@@ -1,0 +1,13 @@
+# Voice AI Travel Buddy — Python Dependencies
+
+# API clients
+anthropic>=0.25.0         # Claude LLM (ASR + LLM)
+openai>=1.30.0            # Whisper ASR + OpenAI TTS
+
+# Audio recording & playback
+sounddevice>=0.4.6        # Microphone input / speaker output
+soundfile>=0.12.1         # Read/write audio files (wav, mp3, flac)
+numpy>=1.26.0             # Raw audio array handling
+
+# Environment variable management
+python-dotenv>=1.0.0      # Load .env file into os.environ
