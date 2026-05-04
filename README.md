@@ -1,4 +1,4 @@
-# 🌍 Travel Buddy Voice AI — Marco
+# 🌍 Travel Buddy Voice AI - Marco
 
 A voice-powered AI travel companion. Speak your travel question → Marco listens, thinks, and talks back!
 
